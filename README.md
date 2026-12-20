@@ -8,7 +8,7 @@ GitHub Pages publishes [zymrael.github.io](https://zymrael.github.io/) from the 
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the homepage](http://127.0.0.1:8000/) and check that [the old software URL](http://127.0.0.1:8000/software/) lands on the Software section.
+Check that [the old software URL](http://127.0.0.1:8000/software/) redirects to [the homepage](http://127.0.0.1:8000/).
 
 ## Planned pages
 
