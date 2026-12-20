@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="64" fill="none" stroke="#c85427" stroke-width=".85">
+  <view id="imprinting" viewBox="0 0 112 64"/>
+  <g transform="translate(56 32) rotate(-15) scale(1.55 .88)" stroke-width=".65">
+    <g id="arc">
+      <ellipse id="loop" cx="15" rx="14" ry="9" transform="rotate(32 15 0)"/>
+      <use href="#loop" transform="rotate(9)"/>
+      <use href="#loop" transform="rotate(18)"/>
+      <use href="#loop" transform="rotate(27)"/>
+      <use href="#loop" transform="rotate(36)"/>
+    </g>
+    <use href="#arc" transform="rotate(45)"/>
+    <use href="#arc" transform="rotate(90)"/>
+    <use href="#arc" transform="rotate(135)"/>
+    <use href="#arc" transform="rotate(180)"/>
+    <use href="#arc" transform="rotate(225)"/>
+    <use href="#arc" transform="rotate(270)"/>
+    <use href="#arc" transform="rotate(315)"/>
+  </g>
+
+  <view id="evo" viewBox="0 64 112 64"/>
+  <g transform="translate(4 96)">
+    <g id="strand">
+      <path id="helix" d="M0 -16 C17 -16 17 22 35 22 S52 -22 69 -22 S87 16 104 16"/>
+      <use href="#helix" transform="scale(1 .88)"/>
+      <use href="#helix" transform="scale(1 .76)"/>
+      <use href="#helix" transform="scale(1 .64)"/>
+    </g>
+    <use href="#strand" transform="scale(1 -1)"/>
+    <path d="M1 -10V10 M5 -9V9 M9 -7V7 M13 -4V4 M21 -6V6 M25 -10V10 M29 -13V13 M33 -14V14 M37 -14V14 M41 -13V13 M45 -10V10 M49 -5V5 M55 -5V5 M59 -10V10 M63 -13V13 M67 -14V14 M71 -14V14 M75 -13V13 M79 -10V10 M83 -6V6 M91 -4V4 M95 -7V7 M99 -9V9 M103 -10V10"/>
+  </g>
+
+  <view id="mad" viewBox="0 128 112 64"/>
+  <g transform="translate(56 146)" fill="#fdfcf9" stroke-linejoin="round">
+    <defs>
+      <g id="layer">
+        <path d="M0 -14 42 0 0 14 -42 0Z"/>
+        <path id="mesh" d="M-36 -2 6 12 M-30 -4 12 10 M-24 -6 18 8 M-18 -8 24 6 M-12 -10 30 4 M-6 -12 36 2" stroke-width=".6"/>
+        <use href="#mesh" transform="scale(-1 1)"/>
+      </g>
+    </defs>
+    <use href="#layer" y="28"/>
+    <use href="#layer" y="14"/>
+    <use href="#layer"/>
+  </g>
+
+  <view id="hyena" viewBox="0 192 112 64"/>
+  <g transform="translate(4 224)">
+    <path id="wave" d="M0 0 C7 0 8 -5 11 -5 S16 11 19 11 23 -28 28 -28 33 25 38 25 43 -19 48 -19 54 13 59 13 65 -8 71 -8 78 5 84 5 92 -2 97 -2 101 0 104 0"/>
+    <use href="#wave" transform="translate(2) scale(.98 .96)"/>
+    <use href="#wave" transform="translate(4) scale(.96 .9)"/>
+    <use href="#wave" transform="translate(6) scale(.94 .83)"/>
+    <use href="#wave" transform="translate(8) scale(.92 .75)"/>
+    <use href="#wave" transform="translate(10) scale(.9 .66)"/>
+    <use href="#wave" transform="translate(12) scale(.88 .56)"/>
+    <use href="#wave" transform="translate(14) scale(.86 .45)"/>
+    <use href="#wave" transform="translate(16) scale(.84 .33)"/>
+    <use href="#wave" transform="translate(18) scale(.82 .2)"/>
+  </g>
+</svg>
